@@ -64,6 +64,21 @@ a{color:inherit}
 .msg p{color:#d6e2e8;margin:0 0 14px}
 .audio-lbl{font-weight:800;color:var(--gold)!important;font-size:14px;margin-top:20px!important}
 .msg .q{border-left:3px solid var(--gold);padding-left:14px;font-style:italic}
+.hub{padding:56px 0 72px;min-height:60vh}
+.hub h1{color:var(--navy);margin-bottom:12px}
+.banner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:var(--navy);color:var(--cream);text-decoration:none;border-radius:22px;padding:30px 34px;max-width:900px;box-shadow:0 30px 50px -30px rgba(4,57,84,.7);transition:transform .25s,box-shadow .25s}
+.banner:hover{transform:translateY(-3px);box-shadow:0 36px 56px -28px rgba(4,57,84,.8)}
+.banner b{display:block;font:800 clamp(26px,3vw,36px)/1.1 var(--serif);margin:4px 0 8px}
+.banner span{display:block;color:#d6e2e8}
+.banner .kick{color:var(--gold);font-size:14px;margin:0}
+.banner .go{color:var(--gold);font-weight:800;margin-top:14px}
+.banner img{width:190px;height:auto;background:#f1ede1;border-radius:14px;padding:14px}
+.back-row{padding-top:18px}.back{display:inline-block;font-weight:700;text-decoration:none;padding:10px 0}
+#menu-digitale .back-row{position:absolute;left:0;right:0}
+#menu-digitale{position:relative}#menu-digitale .hero{padding-top:74px}
+#menu-digitale .back{color:var(--gold)}
+@media(max-width:640px){.banner{grid-template-columns:1fr}.banner img{width:150px;order:-1}}
+@media(prefers-reduced-motion:reduce){.banner{transition:none}}
 footer{padding:28px 0;text-align:center;font-size:14px;opacity:.7}
 @media(max-width:860px){.hero-in,.two{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.phone{width:min(300px,86vw)}}
 @media(max-width:520px){.steps,.plans{grid-template-columns:1fr}}
@@ -96,6 +111,9 @@ function mostra(html) {
   const app = document.getElementById("app");
   app.innerHTML = `<div class="bar"><div class="wrap"><a href="../"><img src="../img/logo-1600.png" alt="LUMI"></a><button type="button" id="esci">Esci</button></div></div>` + html + `<footer>LUMI Production · area riservata</footer>`;
   app.hidden = false; document.getElementById("gate").remove();
+  const vai = id => { ["home", "menu-digitale"].forEach(x => { const el = document.getElementById(x); if (el) el.hidden = x !== id; }); scrollTo(0, 0); };
+  app.addEventListener("click", e => { const a = e.target.closest("[data-open]"); if (!a) return; e.preventDefault(); const id = a.dataset.open; history.replaceState(null, "", id === "home" ? location.pathname : "#" + id); vai(id); });
+  vai(location.hash === "#menu-digitale" ? "menu-digitale" : "home");
   document.getElementById("esci").onclick = () => { try { sessionStorage.removeItem("lumi-pw"); } catch (e) {} location.reload(); };
 }
 const f = document.getElementById("f"), err = document.getElementById("err");
