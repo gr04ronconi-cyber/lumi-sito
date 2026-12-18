@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUMI — Sii protagonista: social, foto, video e grafica</title>
+<meta name="description" content="LUMI è un team creativo per social media management, branding, fotografia e videomaking. Guarda i nostri lavori e costruisci il tuo preventivo personalizzato.">
+<meta name="theme-color" content="#FFF3D4">
+<meta property="og:title" content="LUMI — Sii protagonista">
+<meta property="og:description" content="Social, foto, video e grafica per attività locali. Costruisci il tuo preventivo su misura.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/foto/studio-lettino.jpg">
+<link rel="icon" href="img/logo-400.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,600..900,0..100;1,9..144,600..900,0..100&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8b">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#lavori">Vai ai contenuti</a>
+
+<!-- Logo originale: file mai ricolorato, solo ridimensionato (proporzioni bloccate) -->
+<img id="logo" class="logo-fixed" src="img/logo-1600.png" width="1600" height="644" alt="LUMI">
+
+<header class="hdr pre" id="hdr">
+  <div class="hdr-in">
+    <span class="brand-slot" aria-hidden="true"></span>
+    <nav aria-label="Principale">
+      <ul class="nav" id="nav">
+        <li><a href="#lavori">Lavori</a></li>
+        <li><a href="#servizi">Servizi</a></li>
+        <li><a href="#preventivo" data-open="1">Preventivo</a></li>
+        <li><a href="#chi-siamo">Chi siamo</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-sm mag" href="#preventivo" data-open="1">Richiedi preventivo</a>
+    <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+  <i class="progress" id="progress" aria-hidden="true"></i>
+</header>
+
+<main>
+
+<!-- 1 · Intro: solo il logo, poi sale nell'header e compare il claim -->
+<section class="hero" id="home" aria-label="Home">
+  <div class="hero-stage">
+    <i class="beam b1" aria-hidden="true"></i><i class="beam b2" aria-hidden="true"></i><i class="beam b3" aria-hidden="true"></i>
+    <p class="hero-tag" id="heroTag">Content &amp; Social Media</p>
+    <h1 class="hero-claim" id="heroClaim" aria-label="Sii protagonista con LUMI">
+      <span class="line"><span class="w">Sii</span> <span class="w">protagonista</span></span>
+      <span class="line"><span class="w it">con</span> <span class="w it">LUMI.</span></span>
+    </h1>
+    <p class="hero-sub" id="heroSub">Ecco cosa sappiamo fare.</p>
+    <button class="scroll-cue" id="cue" type="button" aria-label="Scorri per iniziare"><span>Scorri</span><i></i></button>
+  </div>
+</section>
+
+<!-- 2 · Lavori: nastro che scorre da solo, trascinabile -->
+<section class="works" id="lavori" aria-labelledby="t-lav">
+  <div class="wrap w-head">
+    <div>
+      <p class="label gold rv">01 · Lavori</p>
+      <h2 class="rv" id="t-lav" style="--d:.05s">Quello che facciamo,<br><em>in movimento.</em></h2>
+    </div>
+    <div class="w-side rv" style="--d:.1s">
+      <p>Video, foto, caroselli e grafiche: contenuti pensati per far emergere ciò che la tua attività ha già di buono.</p>
+      <div class="filters" role="group" aria-label="Filtra i lavori">
+        <button type="button" data-f="all" aria-pressed="true">Tutti</button>
+        <button type="button" data-f="video" aria-pressed="false">Video</button>
+        <button type="button" data-f="foto" aria-pressed="false">Foto</button>
+        <button type="button" data-f="social" aria-pressed="false">Social</button>
+        <button type="button" data-f="grafica" aria-pressed="false">Grafica</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" id="strip" tabindex="0" role="region" aria-label="Galleria dei lavori: trascina o usa le frecce sinistra e destra">
+    <div class="strip-track" id="track">
+      <figure data-cat="video" class="w-card w-video" style="--h:70vh">
+        <div class="phone">
+          <video id="reel" muted loop playsinline preload="none" poster="img/spicy-poster.jpg" aria-label="Video verticale per una pizzeria">
+            <source src="video/spicy-capricciosa.mp4" type="video/mp4">
+          </video>
+          <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Attiva l’audio">Audio off</button>
+        </div>
+        <figcaption><span class="chip">Video</span> Reel per una pizzeria</figcaption>
+      </figure>
+      <figure data-cat="social" class="w-card flat" style="--h:64vh;--y:-3vh"><div class="ph"><img draggable="false" src="img/adele/01.jpg" loading="lazy" alt="Slide di apertura di un carosello Instagram per uno studio di medicina estetica"></div><figcaption><span class="chip">Social</span> Carosello Instagram</figcaption></figure>
+      <figure data-cat="foto" class="w-card" style="--h:54vh;--y:5vh"><div class="ph"><img draggable="false" src="img/foto/medico-scrive.jpg" loading="lazy" alt="Un medico scrive appunti alla scrivania"></div><figcaption><span class="chip">Foto</span> Ritratto professionale</figcaption></figure>
+      <figure data-cat="social" class="w-card flat" style="--h:66vh;--y:-4vh"><div class="ph"><img draggable="false" src="img/adele/04.jpg" loading="lazy" alt="Slide di un carosello con il ritratto di un membro del team"></div><figcaption><span class="chip">Social</span> Il team in evidenza</figcaption></figure>
+      <figure data-cat="foto" class="w-card" style="--h:58vh;--y:4vh"><div class="ph"><img draggable="false" src="img/foto/preparazione.jpg" loading="lazy" alt="Preparazione degli strumenti prima di una seduta"></div><figcaption><span class="chip">Foto</span> Reportage in studio</figcaption></figure>
+      <figure data-cat="social" class="w-card flat" style="--h:62vh;--y:-2vh"><div class="ph"><img draggable="false" src="img/adele/07.jpg" loading="lazy" alt="Slide di un carosello sul gesto clinico"></div><figcaption><span class="chip">Social</span> Un gesto alla volta</figcaption></figure>
+      <figure data-cat="foto" class="w-card" style="--h:52vh;--y:6vh"><div class="ph"><img draggable="false" src="img/foto/dettaglio.jpg" loading="lazy" alt="Dettaglio di un materiale sterile e certificato"></div><figcaption><span class="chip">Foto</span> Still life</figcaption></figure>
+      <figure data-cat="grafica" class="w-card flat" style="--h:66vh;--y:-4vh"><div class="ph"><img draggable="false" src="img/adele/10.jpg" loading="lazy" alt="Slide finale di un carosello con il logo LUMI"></div><figcaption><span class="chip">Grafica</span> Chiusura con il brand</figcaption></figure>
+      <figure data-cat="foto" class="w-card" style="--h:56vh;--y:3vh"><div class="ph"><img draggable="false" src="img/foto/gesto.jpg" loading="lazy" alt="Un professionista al lavoro durante un trattamento"></div><figcaption><span class="chip">Foto</span> Il gesto professionale</figcaption></figure>
+      <figure data-cat="social" class="w-card flat" style="--h:64vh;--y:-3vh"><div class="ph"><img draggable="false" src="img/adele/05.jpg" loading="lazy" alt="Slide di un carosello sullo studio del caso"></div><figcaption><span class="chip">Social</span> Lo studio del caso</figcaption></figure>
+      <figure data-cat="foto" class="w-card" style="--h:54vh;--y:5vh"><div class="ph"><img draggable="false" src="img/foto/colloquio.jpg" loading="lazy" alt="Colloquio tra medico e paziente ripreso di spalle"></div><figcaption><span class="chip">Foto</span> L’accoglienza</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="wrap strip-ctl">
+    <div class="arrows">
+      <button type="button" id="prevW" aria-label="Lavori precedenti">←</button>
+      <button type="button" id="nextW" aria-label="Lavori successivi">→</button>
+    </div>
+    <p class="hint">Trascina per esplorare</p>
+    <a class="btn mag" href="#servizi">Scopri i servizi</a>
+  </div>
+</section>
+
+<!-- 3 · Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq" data-dir="-1"><div><span>Social media management</span><b>✦</b><span>Branding &amp; design</span><b>✦</b><span>Fotografia</span><b>✦</b><span>Videomaking</span><b>✦</b></div></div>
+  <div class="mq alt" data-dir="1"><div><span>Accendi il tuo brand</span><b>✦</b><span>Sii protagonista</span><b>✦</b><span>Fatti notare</span><b>✦</b><span>Illumina il futuro</span><b>✦</b></div></div>
+</div>
+
+<!-- 4 · Servizi -->
+<section class="services" id="servizi" aria-labelledby="t-serv">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="label rv">02 · Servizi</p>
+      <h2 class="rv" id="t-serv" style="--d:.05s">Tutto in un<br><em>unico posto.</em></h2>
+      <p class="rv" style="--d:.1s">Soluzioni creative e strategiche per valorizzare la tua presenza digitale e connetterti con il tuo pubblico.</p>
+    </header>
+
+    <div class="svc-grid">
+      <article class="svc tilt rv">
+        <span class="n">01</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="12" y="4" width="24" height="40" rx="5"/><path d="M20 38h8"/><path d="M18 14h12M18 20h12M18 26h7"/></svg></div>
+        <h3>Social Media Management</h3>
+        <p>Gestiamo i tuoi social e creiamo strategie di contenuto che favoriscono il coinvolgimento.</p>
+        <ul><li>Pianificazione dei contenuti</li><li>Copywriting e storytelling</li><li>Analisi e report</li></ul>
+      </article>
+      <article class="svc tilt rv" style="--d:.08s">
+        <span class="n">02</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 40 24 8l16 32"/><path d="M14 30h20"/><circle cx="24" cy="8" r="3"/></svg></div>
+        <h3>Branding &amp; Design</h3>
+        <p>Creiamo identità visive memorabili che catturano l’essenza unica del tuo brand.</p>
+        <ul><li>Logo e linee guida</li><li>Locandine, menù, brochure</li><li>Grafiche per i social</li></ul>
+      </article>
+      <article class="svc tilt rv" style="--d:.16s">
+        <span class="n">03</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="12" width="38" height="28" rx="5"/><circle cx="24" cy="26" r="8"/><path d="M17 12l3-6h8l3 6"/></svg></div>
+        <h3>Fotografia</h3>
+        <p>Immagini di alta qualità che raccontano storie ed esaltano ogni dettaglio.</p>
+        <ul><li>Brand, ambienti, ritratti</li><li>Still life e food</li><li>Post produzione</li></ul>
+      </article>
+      <article class="svc tilt rv" style="--d:.24s">
+        <span class="n">04</span>
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="4" y="10" width="30" height="28" rx="5"/><path d="M34 21l10-6v18l-10-6z"/></svg></div>
+        <h3>Videomaking</h3>
+        <p>Reel dinamici e video di taglio cinematografico per catturare l’attenzione.</p>
+        <ul><li>Script e storytelling</li><li>Reel per Instagram e TikTok</li><li>Spot e montaggio</li></ul>
+      </article>
+    </div>
+    <p class="cta-line rv"><a class="btn mag" href="#preventivo" data-open="1">Costruisci il tuo preventivo</a></p>
+  </div>
+</section>
+
+<!-- 5 · Invito al preventivo (il preventivo vero si apre in un pannello) -->
+<section class="invite" id="invito" aria-labelledby="t-inv">
+  <div class="wrap invite-in">
+    <div>
+      <p class="label gold rv">03 · Preventivo</p>
+      <h2 class="rv" id="t-inv" style="--d:.05s">Vuoi un preventivo<br><em>su misura?</em></h2>
+      <p class="rv" style="--d:.1s">Scegli il pacchetto più adatto, aggiungi ciò che ti serve e inviaci la richiesta: ti rispondiamo con una proposta personalizzata.</p>
+    </div>
+    <div class="invite-side rv" style="--d:.15s">
+      <ol><li>Scegli il pacchetto</li><li>Aggiungi le grafiche</li><li>Invia la richiesta</li></ol>
+      <a class="btn mag" href="#preventivo" data-open="1">Apri il preventivo</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · Chi siamo -->
+<section class="about" id="chi-siamo" aria-labelledby="t-about">
+  <div class="wrap">
+    <p class="label rv">04 · Chi siamo</p>
+    <h2 class="rv" id="t-about" style="--d:.05s">Mission e <em>Vision.</em></h2>
+    <p class="scrub" id="scrub">LUMI è una realtà creativa che vuole aiutare aziende, professionisti e attività commerciali a valorizzare la propria identità e costruire una presenza online forte, riconoscibile e orientata alla crescita. Una semplice presenza sui social non basta più: uniamo creatività, analisi e comunicazione.</p>
+
+    <h3 class="sub-h rv">Come lavoriamo</h3>
+    <ol class="flow" id="flow">
+      <li class="rv"><b>01</b><h4>Idea condivisa</h4><p>Prima di partire ci confrontiamo sul format: quattro teste ragionano meglio di una.</p></li>
+      <li class="rv" style="--d:.08s"><b>02</b><h4>Produzione</h4><p>Foto, video e grafiche realizzati insieme, sul campo.</p></li>
+      <li class="rv" style="--d:.16s"><b>03</b><h4>Post produzione</h4><p>Montaggio, colore e ritocco per valorizzare, non stravolgere.</p></li>
+      <li class="rv" style="--d:.24s"><b>04</b><h4>Revisione del team</h4><p>Tutti vediamo il risultato prima che esca: dove non arriva uno arriva l’altro.</p></li>
+      <li class="rv" style="--d:.32s"><b>05</b><h4>Pubblicazione</h4><p>Post programmati in anticipo, nel giorno e nell’orario giusto.</p></li>
+      <i class="flow-line" aria-hidden="true"><i id="flowFill"></i></i>
+    </ol>
+
+    <h3 class="sub-h rv">Il team</h3>
+    <div class="team">
+      <article class="member tilt rv"><div class="avatar" aria-hidden="true">MZ</div><h4>Mara Zanrossi</h4><p class="role">Graphic design</p></article>
+      <article class="member tilt rv" style="--d:.08s"><div class="avatar" aria-hidden="true">MS</div><h4>Melissa Stoppa</h4><p class="role">Social media manager</p></article>
+      <article class="member tilt rv" style="--d:.16s"><div class="avatar" aria-hidden="true">ES</div><h4>Eros Salvatore</h4><p class="role">Fotografo</p></article>
+      <article class="member tilt rv" style="--d:.24s"><div class="avatar" aria-hidden="true">BR</div><h4>Bryan Ronconi</h4><p class="role">Videomaker</p></article>
+    </div>
+    <p class="todo-line rv"><span class="todo">Foto e presentazioni del team da inserire</span></p>
+  </div>
+</section>
+
+<!-- 7 · Contatti + footer -->
+<section class="contact" id="contatti" aria-labelledby="t-cont">
+  <div class="wrap">
+    <p class="label rv">05 · Contatti</p>
+    <h2 class="rv" id="t-cont" style="--d:.05s">Accendi il <em>tuo brand.</em></h2>
+    <ul class="socials rv" style="--d:.1s">
+      <li><span>Email</span><a class="mail" href="mailto:">email</a></li>
+      <li><span>Instagram</span><a id="lnkIg" href="#" target="_blank" rel="noopener">@lu.mi.production</a></li>
+      <li><span>Facebook</span><a id="lnkFb" href="#" target="_blank" rel="noopener">LuMiProduction</a></li>
+      <li><span>LinkedIn</span><a id="lnkLi" href="#" target="_blank" rel="noopener">LUMI Production</a></li>
+      <li><span>WhatsApp</span><a id="lnkWa" href="#" target="_blank" rel="noopener">Scrivici un messaggio</a></li>
+    </ul>
+  </div>
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <a class="foot-logo rv" href="#home" aria-label="LUMI — torna su"><img src="img/logo-1600.png" width="1600" height="644" loading="lazy" alt="LUMI"></a>
+      <p>Siamo un’agenzia creativa guidata dalla passione. Ci specializziamo in social media, branding, fotografia e video pensati per creare connessioni ed evocare emozioni.</p>
+      <p class="fine">© <span class="yr">2026</span> LUMI Production · Roma, Europa <span class="todo">· P.IVA da inserire</span></p>
+    </div>
+  </footer>
+</section>
+
+</main>
+
+<!-- Pannello preventivo: nascosto finché non si clicca su "Preventivo" -->
+<div class="qpanel" id="preventivo" role="dialog" aria-modal="true" aria-labelledby="t-prev" inert>
+  <div class="qp-bar">
+    <img class="qp-logo" src="img/logo-400.png" width="400" height="161" alt="LUMI">
+    <div class="qtabs" role="tablist" aria-label="Fasi del preventivo">
+      <button role="tab" id="tab1" aria-selected="true" aria-controls="pane1" type="button">1 · Pacchetti e prezzi</button>
+      <button role="tab" id="tab2" aria-selected="false" aria-controls="pane2" type="button">2 · Il tuo preventivo</button>
+    </div>
+    <button class="qp-x" id="qpx" type="button" aria-label="Chiudi il preventivo">×</button>
+  </div>
+  <div class="quote-bg" aria-hidden="true"></div>
+  <div class="wrap qp-body">
+    <section class="pane" id="pane1" role="tabpanel" aria-labelledby="tab1">
+      <header class="sec-head">
+        <p class="label gold">Pacchetti e prezzi</p>
+        <h2 id="t-prev">Scegli il tuo<br><em>pacchetto.</em></h2>
+        <p>Il listino mensile di LUMI. Trovi il tipo di realtà più adatto e vedi cosa è incluso in ogni pacchetto.</p>
+      </header>
+    <div class="q-step">
+      <p class="q-num">1</p>
+      <div>
+        <h3>Che tipo di realtà sei?</h3>
+        <div class="seg" role="radiogroup" aria-label="Tipo di realtà" id="seg">
+          <button role="radio" aria-checked="true" data-k="small" type="button">Piccola realtà</button>
+          <button role="radio" aria-checked="false" data-k="business" type="button">Profilo Business</button>
+          <i class="seg-thumb" aria-hidden="true"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-step">
+      <p class="q-num">2</p>
+      <div class="q-full">
+        <h3>Scegli il pacchetto mensile</h3>
+        <div class="pkgs" id="pkgs" role="radiogroup" aria-label="Pacchetti"></div>
+        <p class="note" id="pkgNote"></p>
+      </div>
+    </div>
+
+
+      <p class="next"><button class="btn mag" type="button" id="goNext">Continua con il preventivo →</button></p>
+    </section>
+
+    <section class="pane" id="pane2" role="tabpanel" aria-labelledby="tab2" hidden>
+      <header class="sec-head">
+        <p class="label gold">Il tuo preventivo</p>
+        <h2>Ultimi<br><em>dettagli.</em></h2>
+        <p>Aggiungi le grafiche che ti servono, controlla il riepilogo e inviaci la richiesta.</p>
+      </header>
+    <div class="q-step">
+      <p class="q-num">3</p>
+      <div class="q-full">
+        <h3>Grafiche a consumo <span class="opt">(facoltativo)</span></h3>
+        <div class="addons" id="addons"></div>
+        <p class="note">Stampa esclusa: i prezzi si riferiscono al solo lavoro grafico.</p>
+      </div>
+    </div>
+
+
+    <div class="q-step">
+      <p class="q-num">4</p>
+      <div class="q-full q-final">
+        <div class="summary" id="summary" aria-live="polite"></div>
+        <form class="qform" id="qform" novalidate>
+          <h3>Chi sei?</h3>
+          <div class="two">
+            <label>Nome e cognome *<input name="nome" autocomplete="name" required></label>
+            <label>La tua attività *<input name="attivita" required></label>
+          </div>
+          <div class="two">
+            <label>Email *<input name="email" type="email" autocomplete="email" required></label>
+            <label>Telefono<input name="tel" type="tel" autocomplete="tel"></label>
+          </div>
+          <label>Note o richieste particolari<textarea name="note" rows="3" placeholder="Raccontaci di cosa ti occupi e cosa vorresti ottenere."></textarea></label>
+          <div class="send">
+            <button class="btn mag" type="submit">Invia la richiesta via email</button>
+            <button class="btn ghost mag" type="button" id="waBtn">Invia su WhatsApp</button>
+          </div>
+          <p class="form-msg" id="qMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+      <p class="next"><button class="btn ghost" type="button" id="goPrev">← Cambia pacchetto</button></p>
+    </section>
+  </div>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Anteprima"><button class="lb-x" id="lbx" aria-label="Chiudi">×</button><img id="lbi" alt=""></div>
+
+<script src="js/main.js?v=8b"></script>
+</body>
+</html>
