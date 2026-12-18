@@ -10,46 +10,46 @@ const CONTACT = {
   linkedin: "company/lumi-production"
 };
 // true = mostra i prezzi dei pacchetti sul sito; false = mostra "su preventivo".
-const SHOW_PRICES = true;
+const SHOW_PRICES = false;
 
-// Pacchetti dal listino della riunione del 29/09/2026.
+// Pacchetti (prezzi tolti dalla versione pubblica: si mostrano "su preventivo").
 const PACKAGES = {
   small: [
-    { id: "start", name: "Start", price: 300,
+    { id: "start", name: "Start", price: 0,
       hl: ["4 reel al mese", "4 post fotografici", "1 shooting mensile"],
       all: ["Strategia base e analisi base", "Calendario editoriale e copywriting", "Preparazione, post produzione e pubblicazione", "Ottimizzazione e storie non incluse", "Campagne ADV come extra"] },
-    { id: "medio", name: "Medio", price: 500,
+    { id: "medio", name: "Medio", price: 0,
       hl: ["4–8 reel al mese", "4–8 post fotografici", "1–2 shooting mensili"],
       all: ["Strategia e analisi avanzate", "Calendario editoriale e copywriting", "Ottimizzazione dei contenuti", "Storie: repost", "1 grafica al mese", "Campagne ADV come extra"] },
-    { id: "pro", name: "Pro", price: 900,
+    { id: "pro", name: "Pro", price: 0,
       hl: ["8 reel al mese", "8 post fotografici", "2 shooting mensili"],
       all: ["Strategia e analisi complete", "Calendario editoriale e copywriting", "Ottimizzazione dei contenuti", "Storie: repost + eventi", "2 grafiche al mese", "Storie promozionali", "Campagne ADV come extra"] },
-    { id: "premium", name: "Premium", price: 1200,
+    { id: "premium", name: "Premium", price: 0,
       hl: ["8–10 reel al mese", "8–10 post fotografici", "2–3 shooting mensili"],
       all: ["Strategia e analisi professionali", "Calendario editoriale e copywriting", "Ottimizzazione dei contenuti", "3 storie a settimana", "4 grafiche al mese", "Storie promozionali", "ADV: strategia, campagne, monitoraggio e report", "Budget ADV da 200 € minimo"] }
   ],
   business: [
-    { id: "business", name: "Business", price: 1500,
+    { id: "business", name: "Business", price: 0,
       hl: ["8 reel al mese", "8 post fotografici", "4 grafiche social + 2 promozioni"],
       all: ["Analisi di brand, competitor e target", "Strategia comunicativa e mensile", "Gestione Instagram e Facebook", "Calendario, copywriting, pubblicazione", "Analisi mensile", "ADV base: gestione e ottimizzazione campagne", "Budget ADV 300 € incluso"] },
-    { id: "business-medio", name: "Business Medio", price: 2250,
+    { id: "business-medio", name: "Business Medio", price: 0,
       hl: ["10 reel + 1 video istituzionale/spot", "10 post fotografici", "6 grafiche social + 2 promozioni"],
       all: ["Analisi di brand, competitor e target", "Strategia comunicativa e mensile", "Gestione Instagram e Facebook", "Calendario, copywriting, pubblicazione", "Analisi mensile", "ADV avanzata: gestione e ottimizzazione campagne", "Budget ADV 700 € incluso", "Consulenza d’immagine e coerenza dei contenuti"] },
-    { id: "business-pro", name: "Business Pro", price: 3000,
+    { id: "business-pro", name: "Business Pro", price: 0,
       hl: ["12 reel + 2 video istituzionali/spot", "12 post fotografici", "10 grafiche social + 4 promozioni"],
       all: ["Analisi di brand, competitor e target", "Strategia comunicativa e mensile", "Gestione Instagram e Facebook", "Calendario, copywriting, pubblicazione", "Analisi mensile", "ADV professionale: gestione e ottimizzazione campagne", "Budget ADV 1.000 € incluso", "Consulenza d’immagine e coerenza dei contenuti"] }
   ]
 };
 // Listino grafica a consumo (provvisorio, dal preventivo: da confermare con il team).
 const ADDONS = [
-  { id: "volantino", name: "Volantino", price: 50 },
-  { id: "locandina", name: "Locandina", price: 60 },
-  { id: "bigl", name: "Biglietto da visita", price: 60 },
-  { id: "logo", name: "Logo", price: 100 },
-  { id: "menu", name: "Menù", price: 120 },
-  { id: "brochure", name: "Brochure", price: 300 },
-  { id: "brand-base", name: "Branding base", price: 400 },
-  { id: "brand-full", name: "Branding completo", price: 1000 }
+  { id: "volantino", name: "Volantino", price: 0 },
+  { id: "locandina", name: "Locandina", price: 0 },
+  { id: "bigl", name: "Biglietto da visita", price: 0 },
+  { id: "logo", name: "Logo", price: 0 },
+  { id: "menu", name: "Menù", price: 0 },
+  { id: "brochure", name: "Brochure", price: 0 },
+  { id: "brand-base", name: "Branding base", price: 0 },
+  { id: "brand-full", name: "Branding completo", price: 0 }
 ];
 
 /* ================= CODICE ================= */
